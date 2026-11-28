@@ -2,6 +2,7 @@
 
 ## Project Overview
 This project focuses on cleaning, preprocessing, and exploring an e-commerce retail transactions dataset using Python.
+
 The main goal is to improve data quality, handle missing and inconsistent values, create meaningful features, and explore sales and customer purchasing behavior.
 
 ## Tools & Libraries
@@ -14,7 +15,7 @@ The main goal is to improve data quality, handle missing and inconsistent values
 ## Project Structure
 
 ```text
-Ecommerce-data-analysis/
+ecommerce-data-analysis/
 │
 ├── ecommerce-data-cleaning.ipynb
 ├── ecommerce_retail_transactions_raw.csv
@@ -76,7 +77,7 @@ The project includes:
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/Arm1ta/Ecommerce-data-analysis.git
+git clone https://github.com/Arm1ta/ecommerce-data-analysis.git
 ```
 
 2. Install the required libraries:
